@@ -1,2 +1,1 @@
-
-Why hello there. Maybe this is working?
+The greenrift99.github.io site, static contents under /docs
